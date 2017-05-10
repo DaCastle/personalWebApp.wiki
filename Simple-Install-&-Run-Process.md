@@ -1,6 +1,6 @@
 # Step 1 - Install Node.js if you don't have it on your system already
 ## For Windows - Download V6.X LTS version - https://nodejs.org/en/ - simple install wizard
-## Ensure downloaded/installed correctly - run `npm -v` - if all is well, will simply print the version number
+## Ensure downloaded/installed correctly - run `npm -v` in a command prompt - if all is well, will simply print the version number
 
 # Step 2 -  Download the personalWebApp repo
 ## After downloading, unzip to your preferred location
