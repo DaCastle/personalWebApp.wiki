@@ -8,5 +8,5 @@
 # Step 3 - Getting ready to Run
 ## cd into the personalWebApp folder via the command prompt - (`cd Desktop/personalWebApp` if you saved to Desktop)
 ## run the command `npm start`
-# Hopefully you will see a few commands being automatically run, ending with letting you know your http port 8000 is being watched - as long as your node local server is running, you should be able to access the localhost url in your browser
+## Hopefully you will see a few commands being automatically run, ending with letting you know your http port 8000 is being watched - as long as your node local server is running, you should be able to access the localhost url in your browser
 ## To stop your local node server, simply combo CTRL + C
